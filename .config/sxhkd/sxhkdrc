@@ -1,0 +1,39 @@
+############################
+# Lanzador de programas
+############################
+super + Return
+    urxvt
+
+super + d
+    dmenu_run
+
+############################
+# Control de ventanas (bspwm)
+############################
+# Cerrar ventana
+super + q
+    bspc node -c
+
+# Mover foco
+super + {h,j,k,l}
+    bspc node -f {west,south,north,east}
+
+# Mover ventana
+super + shift + {h,j,k,l}
+    bspc node -s {west,south,north,east}
+
+############################
+# Workspace / Desktops
+############################
+super + {1-9,0}
+    bspc desktop -f '^{1-9,10}'
+
+############################
+# Bloquear pantalla con slock
+############################
+super + x
+    slock
+
+# Recargar sxhkd
+super + Escape
+    pkill -USR1 -x sxhkd

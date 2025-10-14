@@ -1,0 +1,66 @@
+! ============ Fuentes ===============
+
+URxvt.font: xft:BigBlueTerm437 Nerd Font:size=12,xft:DejaVu Sans:size=12
+URxvt.boldFont: xft:BigBlueTerm437 Nerd Font:style=Bold:size=12
+URxvt.italicFont: xft:BigBlueTerm437 Nerd Font:style=Italic:size=12
+URxvt.boldItalicFont: xft:BigBlueTerm437 Nerd Font:style=Bold Italic:size=12
+
+! ============ Colores ===============
+
+
+URxvt*foreground:   #D8DEE9
+URxvt*background:   #2E3440
+URxvt*cursorColor:  #88C0D0
+
+! Negro
+URxvt*color0:  #3B4252
+URxvt*color8:  #4C566A
+
+! Rojo
+URxvt*color1:  #BF616A
+URxvt*color9:  #BF616A
+
+! Verde
+URxvt*color2:  #A3BE8C
+URxvt*color10: #A3BE8C
+
+! Amarillo
+URxvt*color3:  #EBCB8B
+URxvt*color11: #EBCB8B
+
+! Azul
+URxvt*color4:  #81A1C1
+URxvt*color12: #81A1C1
+
+! Magenta
+URxvt*color5:  #B48EAD
+URxvt*color13: #B48EAD
+
+! Cyan
+URxvt*color6:  #88C0D0
+URxvt*color14: #8FBCBB
+
+! Blanco
+URxvt*color7:  #E5E9F0
+URxvt*color15: #ECEFF4
+
+! ========= Extra =========
+URxvt.scrollBar: false
+URxvt.cursorBlink: true
+URxvt*transparent: true
+URxvt*shading: 20
+
+! Extensiones Perl de URxvt
+URxvt*perl-lib: /usr/lib/urxvt/perl
+URxvt*perl-ext-common: default,matcher
+
+! URL matcher
+URxvt*url-launcher: xdg-open
+URxvt*matcher.button: 1   ! Click izquierdo abre enlaces
+
+! ELIMINANDO COSAS INUTILES
+URxvt.iso14755: false
+URxvt.iso14755_52: false
+
+URxvt.keysym.Shift-Control-V:     eval:paste_clipboard
+URxvt.keysym.Shift-Control-C:     eval:selection_to_clipboard

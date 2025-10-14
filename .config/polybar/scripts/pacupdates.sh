@@ -1,0 +1,8 @@
+#!/bin/sh
+updates=$(checkupdates 2>/dev/null | wc -l)
+
+if [ "$updates" -gt 0 ]; then
+    echo "U: $updates"
+else
+    echo "U: 0"
+fi
