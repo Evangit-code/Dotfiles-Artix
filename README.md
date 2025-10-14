@@ -1,2 +1,16 @@
-# Dotfiles-Artix
-This is all config files for my new artix linux setup
+# Dotfiles - Artix Linux
+
+Configuraciones personales de Evan en Artix Linux sin systemd ni AUR.
+
+## Info
+- WM: bspwm  
+- Shell: zsh  
+- Terminal: uxvrt  
+- Fuente: BigBlueTerm437 Nerd Font Mono  
+- Tema: Nord  
+- Editor: nvim  
+
+## Instalación
+```bash
+git clone
+```
