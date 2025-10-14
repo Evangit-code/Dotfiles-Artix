@@ -12,5 +12,5 @@ Configuraciones personales de Evan en Artix Linux sin systemd ni AUR.
 
 ## Instalación
 ```bash
-git clone
+git clone https://github.com/Evangit-code/Dotfiles-Artix.git
 ```
